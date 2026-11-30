@@ -385,11 +385,12 @@ header {
 }
 .about-right p {
    margin-bottom: 32px;
+   font-family: 'Plus Jakarta Sans';
    font-size: 0.925rem;
    line-height: 1.7;
    color: var(--text-muted);
 }
-.about-right span { color: var(--text-dark); font-weight: 700; }
+.about-right span { color: var(--text-dark); font-weight: 700; font-family: 'JetBrains Mono';}
 @media (min-width: 768px) {
   .about-gradient {
      width: 70%;
@@ -432,6 +433,7 @@ header {
     
 .isi-tab {
     background-color: var(--color-btn);
+    font-family: 'Plus Jakarta Sans';
     color: var(--color-btn-hover);
     width: 100%;
     padding: 20px;
@@ -590,6 +592,7 @@ header {
 }
 .description-project p {
    font-size: clamp(0.85rem, 0.4dvw, 0.95rem);
+   font-family: 'Plus Jakarta Sans';
    line-height: 1.6;
    margin-bottom: 0.6rem;
    color: var(--color-btn-hover);

@@ -293,7 +293,7 @@ header {
 
 }
 .hero-text p { 
-   font-size: 1rem; 
+   font-size: 0.875rem; 
    line-height: 1.6; 
    color: var(--text-muted);
    max-width: 58ch;
@@ -385,7 +385,7 @@ header {
 }
 .about-right p {
    margin-bottom: 32px;
-   font-size: 1rem;
+   font-size: 0.925rem;
    line-height: 1.7;
    color: var(--text-muted);
 }

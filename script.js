@@ -62,7 +62,7 @@ uMode.addEventListener('click', () => {
 });
 
 
-//modal
+// Fitur Modal
 const modal = document.getElementById('imgModal');
 const modalImg = document.getElementById('modalImg');
 const modalCaption = document.getElementById('modalCaption');

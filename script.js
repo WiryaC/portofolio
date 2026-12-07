@@ -89,3 +89,39 @@ document.addEventListener('keydown', (e) => {
     document.body.style.overflow = '';
   }
 });
+
+//  Fitur Typing
+const profesi = ['Cyber Security Enthusiast', 'Aspiring Pentester'];
+let wordIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+
+const el = document.getElementById('typed');
+
+function ngetik() {
+  const kataSekarang = profesi[wordIndex];
+  
+  if (isDeleting) {
+    charIndex--;
+    el.textContent = kataSekarang.substring(0, charIndex);
+    
+    if (charIndex === 0) {
+      isDeleting = false;
+      wordIndex = (wordIndex + 1) % profesi.length;
+      setTimeout(ngetik, 300)
+      return;
+    }
+    setTimeout(ngetik, 45);
+  } else {
+    charIndex++;
+    el.textContent = kataSekarang.substring(0, charIndex);
+    
+    if (charIndex === kataSekarang.length) {
+      isDeleting = true;
+      setTimeout(ngetik, 1900);
+      return;
+    }
+    setTimeout(ngetik, 170);
+  }
+}
+ngetik();

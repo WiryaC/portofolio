@@ -283,14 +283,29 @@ header {
    font-size: clamp(1.7rem, 1.6rem + 5vw, 3.75rem);
    display: block;
    font-weight: 700;
-   line-height: 1.05;
+   line-height: 1;
    letter-spacing: 0.02em;
    background: var(--gradient-gold);
    -webkit-background-clip: text;
    background-clip: text;
    color: transparent;
-   
-
+}
+#typed {
+   color: var(--text-muted);
+   font-size: clamp(1.1rem, 1rem + 1vw, 1.375rem);
+   font-weight: 500;
+   line-height: 1.2;
+}
+.cursor {
+   display: inline-block;
+   font-size: clamp(1.1rem, 1rem + 1vw, 1.375rem);
+   font-weight: 500;
+   color: var(--text-muted);
+   animation: kedip 0.6s infinite;
+}
+@keyframes kedip {
+   0%, 100% {opacity: 1;}
+   50% {opacity: 0;}
 }
 .hero-text p { 
    font-size: 0.875rem; 

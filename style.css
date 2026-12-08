@@ -244,6 +244,16 @@ header {
    gap: 24px;
    min-height: auto;
 }
+/*  REVEAL  */
+.reveal {
+   opacity: 0;
+   transform: translateY(30px);
+   transition: 1.1s;
+}
+.reveal.muncul {
+   opacity: 1;
+   transform: translateY(0);
+}
 
 /* HERO SECTION */
 .hero {
@@ -256,6 +266,13 @@ header {
    align-items: center;
    gap: 24px;
    min-height: 100dvh;
+   opacity: 0;
+   transform: translateY(30px);
+   transition: 1.1s;
+}
+.hero.muncul {
+   opacity: 1;
+   transform: translateY(0);
 }
 
 .hero-gradient {

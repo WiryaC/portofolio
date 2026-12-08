@@ -125,3 +125,11 @@ function ngetik() {
   }
 }
 ngetik();
+
+
+// Fitur Intersection Observer
+
+window.addEventListener('load', () => {
+  const hero = document.querySelector('.hero')
+  hero.classList.add('muncul')
+});

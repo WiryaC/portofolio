@@ -444,7 +444,7 @@ header {
     display: flex;
     flex-direction: rows;
     gap: 5px;
-    max-width: 100%;
+    max-width: 87%;
 }
 .tombol-tab {
     background-color: var(--color-btn);
@@ -665,6 +665,7 @@ header {
 }
 .footer-bottom {
   color: var(--color-btn);
+  font-size: 12px;
 }
 
 

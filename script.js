@@ -142,7 +142,7 @@ const observer = new IntersectionObserver((entries) => {
       observer.unobserve(entry.target);
     }
   });
-}, { threshold: 0.3 });
+}, { threshold: 0.2 });
 
 document.querySelectorAll(".reveal").forEach(el => {
   observer.observe(el);
